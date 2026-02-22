@@ -33,7 +33,7 @@ body{
     letter-spacing:1px;
 }
 
-/* Password Display */
+
 .display-container{
     margin-bottom:25px;
 }
@@ -94,7 +94,7 @@ body{
     accent-color:#6366f1;
 }
 
-/* Checkboxes */
+
 .input-container div{
     margin-bottom:12px;
     font-size:14px;
@@ -108,7 +108,7 @@ input[type="checkbox"]{
     cursor:pointer;
 }
 
-/* Strength */
+
 .strength-container{
     display:flex;
     justify-content:space-between;
@@ -124,7 +124,7 @@ input[type="checkbox"]{
     transition:0.3s ease;
 }
 
-/* Generate Button */
+
 .generateButton{
     width:100%;
     padding:14px;
